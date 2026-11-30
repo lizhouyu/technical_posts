@@ -1,15 +1,15 @@
 ---
-title: "Spiking robot plans; flash-banked experience; LLM-adaptive electrical twins; Rubin's tokens per watt"
+title: "Spiking robot plans; flash-banked experience; real-time electrical models for AI data centers; Rubin's tokens per watt"
 date: 2026-11-30 08:30:00 +0800
 categories: [Daily Brief, Robot Computing, Digital Twins, Power]
 tags: [robot-computing, energy, spiking, edge, nand-flash, digital-twin, emt, forecasting, mlperf, rubin, industry, academia]
-description: "The first spiking world-action model runs robot imagination at far lower energy, and a compute-in-flash experience bank adds up to 2.34x energy efficiency on the edge. A GPT-2-based digital twin predicts data-center electromagnetic transients for unseen configurations, a thermal-guided forecaster pins 1-second GPU load near 1% error, and NVIDIA's first MLPerf Endpoints result posts a 10x throughput-per-watt claim for Rubin."
+description: "The first spiking world-action model runs robot imagination at far lower energy, and a compute-in-flash experience bank adds up to 2.34x energy efficiency on the edge. A full AI data-center electrical model runs in real time on hardware-in-the-loop, a thermal-guided forecaster pins 1-second GPU load near 1% error, and NVIDIA's first MLPerf Endpoints result posts a 10x throughput-per-watt claim for Rubin."
 ---
 
 ## At a glance
 
 - **Robot "imagination" gets an energy budget.** The first [spiking neural network](https://en.wikipedia.org/wiki/Spiking_neural_network "Spiking neural network (SNN): neurons exchange sparse binary spikes, computing with additions instead of multiplications, which saves power.") world-action model keeps task success at far lower energy; a [compute-in-flash](https://arxiv.org/abs/2611.25580 "FlashX: experience search executed inside NAND flash.") experience bank cuts retrieval energy up to 2.34×.
-- **Facility electrical behavior becomes a software twin.** A GPT-2-based [digital twin](https://en.wikipedia.org/wiki/Digital_twin "Digital twin: a virtual model updated from its physical counterpart; here used for prediction.") predicts data-center electromagnetic transients for unseen configurations without retraining; a thermal-guided forecaster pins 1-second GPU load to about 1% error.
+- **Facility electrical behavior goes real-time.** A full AI data-center [electromagnetic-transient](https://en.wikipedia.org/wiki/Electromagnetic_transient_program "EMT simulation: microsecond-scale, circuit-level modeling of voltage and current dynamics — high fidelity, high compute cost.") model with co-located generation runs on [hardware-in-the-loop](https://en.wikipedia.org/wiki/Hardware_in_the_loop "Hardware-in-the-loop (HIL): real controllers tested against a simulator running in lockstep with wall-clock time."); a thermal-guided forecaster pins 1-second GPU load to about 1% error.
 - **Vera Rubin's MLPerf debut is a power argument.** Provisional agentic result: more than 10× the throughput per watt of GB300 NVL72 at equal response speed.
 
 ## Key developments
@@ -30,13 +30,13 @@ Implication: The robot's memory hierarchy is becoming part of the energy design 
 
 **Source:** [arXiv 2611.25580](https://arxiv.org/abs/2611.25580 "Abstract: CBA NAND architecture, search and energy results.").
 
-### 3. An electrical digital twin that adapts at inference time · submitted 24 Nov 2026 · academia / facility digital twin
+### 3. AI data centers move to real-time electrical models · submitted 25 Nov 2026 · academia / real-time facility model
 
-Load surges from workload reallocation induce [electromagnetic transients](https://en.wikipedia.org/wiki/Electromagnetic_transient_program "EMT simulation: microsecond-scale, circuit-level modeling of voltage and current dynamics — high fidelity, high compute cost.") (EMTs) that high-fidelity solvers model too slowly for fleet-scale studies, and learned twins break when the facility's configuration changes. Jena et al. treat EMT prediction as system identification under parametric uncertainty and use [in-context learning](https://en.wikipedia.org/wiki/In-context_learning "In-context learning (ICL): adapting a model at inference from examples in its prompt, without retraining.") — a small set of EMT trajectories as examples — so their GPT-2-based twin adapts to unseen data-center configurations at inference, with no retraining. Across three EMT scenarios it out-predicts three non-adaptive baselines and runs far faster than the full solver.
+The [electromagnetic transients](https://en.wikipedia.org/wiki/Electromagnetic_transient_program "EMT simulation: microsecond-scale, circuit-level modeling of voltage and current dynamics — high fidelity, high compute cost.") (EMTs) of an AI data center have mostly been modeled offline, too slowly to close the loop with live controls. Choudhuri, Siddique and Ray Chaudhuri run a full AI data-center EMT model — with co-located generation, power plants sited behind the facility's own meter — in real time on the Typhoon HIL platform, fitting it onto real-time hardware through solver core-partitioning and CPU core mapping. Component models are benchmarked against the industry-standard PSCAD/EMTDC and show key differences; on top of the model, the team adds control coordination to keep downtime minimal and a reconnection logic that trims transients, and simulations cover behavior under different disturbances while validating the coordination.
 
-Implication: Configuration churn is the failure mode of learned facility models; adaptation at inference is the fix under test.
+Implication: Facility-scale electrical fidelity is getting fast enough to test control logic against — a step from offline twins toward closed-loop operations.
 
-**Source:** [arXiv 2611.32882](https://arxiv.org/abs/2611.32882 "Jena et al., Adaptive EMT-level Digital Twins for Data Centers via In-Context Learning with LLMs, arXiv 2611.32882, submitted 24 November 2026.").
+**Source:** [arXiv 2611.35145](https://arxiv.org/abs/2611.35145 "Choudhuri, Siddique and Ray Chaudhuri, Real-time EMT Modeling and Control Coordination of AI Data Centers with Co-Located Generation, arXiv 2611.35145, submitted 25 November 2026.").
 
 ### 4. Thermal guidance pays in 1-second load forecasting · submitted 19 Nov 2026 · academia / power forecasting
 
@@ -56,7 +56,7 @@ Implication: The headline metric is shifting from latency to work per watt; thes
 
 ## Bottom line
 
-Robots gain an explicit energy stack — spiking plans, flash-resident memory — while facilities gain electrical twins that adapt without retraining and second-scale forecasts with thermal physics inside. The industry's power story now carries a benchmark number. The arXiv items are preprints; the MLPerf figures are vendor-reported.
+Robots gain an explicit energy stack — spiking plans, flash-resident memory — while facilities move EMT modeling onto real-time hardware with control coordination and add second-scale forecasts with thermal physics inside. The industry's power story now carries a benchmark number. The arXiv items are preprints; the MLPerf figures are vendor-reported.
 
 ## Also noted
 
@@ -68,7 +68,7 @@ Robots gain an explicit energy stack — spiking plans, flash-resident memory �
 
 - [**CBA NAND**](https://arxiv.org/abs/2611.25580 "CMOS Directly Bonded to Array: flash with compute logic bonded into the memory stack."): flash with compute logic in the stack.
 - [**EMT**](https://en.wikipedia.org/wiki/Electromagnetic_transient_program): electromagnetic transient, microsecond-scale electrical dynamics.
-- [**ICL**](https://en.wikipedia.org/wiki/In-context_learning): in-context learning, adapting at inference from examples.
+- [**HIL**](https://en.wikipedia.org/wiki/Hardware_in_the_loop): hardware-in-the-loop, real controllers tested against a simulator running in real time.
 - [**MLPerf**](https://mlcommons.org/benchmarks/): MLCommons' benchmark suites.
 - [**NVL72**](https://www.nvidia.com/en-us/data-center/gb300-nvl72/ "NVIDIA GB300 NVL72: liquid-cooled 72-GPU rack-scale system."): a 72-GPU rack-scale system.
 - [**SAC**](https://en.wikipedia.org/wiki/Soft_actor-critic): soft actor-critic, an RL algorithm.
