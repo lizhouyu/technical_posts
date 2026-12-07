@@ -1,0 +1,13 @@
+# Daily Brief Library
+
+Archive of weekday research digests. One markdown file per brief, named `YYYY-MM-DD-<slug>.md`.
+
+- 2026-11-27: thermal-aware robot policies, leak response, TVA tariff
+- 2026-11-30: spiking WAM, flash experience store, EMT electrical twins, Rubin perf/watt
+- 2026-12-01: Jetson speculative VLA, 5G offload, checkpoint-flex dispatch, price arbitrage
+- 2026-12-02: VLA frequency-prefix, robot milling energy forecast, grid-to-GPU blueprint, FERC bill
+- 2026-12-03: spiking VLA heads, dynamic WAM computation
+- 2026-12-04: Port-Hamiltonian world models, WAAM cooling twin, Next-WAM
+- 2026-12-07: CLOSURE-VLA, GRACE-VLA, electro-thermal cooling twin, NVIDIA grid dimmer
+
+Live posts: https://lizhouyu.github.io/technical_posts/
