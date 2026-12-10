@@ -9,5 +9,8 @@ Archive of weekday research digests. One markdown file per brief, named `YYYY-MM
 - 2026-12-03: spiking VLA heads, dynamic WAM computation
 - 2026-12-04: Port-Hamiltonian world models, WAAM cooling twin, Next-WAM
 - 2026-12-07: CLOSURE-VLA, GRACE-VLA, electro-thermal cooling twin, NVIDIA grid dimmer
+- 2026-12-08: LiteVA, frozen visual planning, per-layer GPU joules, per-iteration clock shifts, cost of late power
+- 2026-12-09: on-board VLA quantization, GlanceDrive, unmeasured-GPU energy, low-inertia cooling cliff
+- 2026-12-10: async VLA execution joules, AMD APU VLA engine, training-job twin, board power budget, utility flexibility
 
 Live posts: https://lizhouyu.github.io/technical_posts/
