@@ -12,5 +12,7 @@ Archive of weekday research digests. One markdown file per brief, named `YYYY-MM
 - 2026-12-08: LiteVA, frozen visual planning, per-layer GPU joules, per-iteration clock shifts, cost of late power
 - 2026-12-09: on-board VLA quantization, GlanceDrive, unmeasured-GPU energy, low-inertia cooling cliff
 - 2026-12-10: async VLA execution joules, AMD APU VLA engine, training-job twin, board power budget, utility flexibility
+- 2026-12-11: VLA hardware-in-the-loop, energy-aware robot control, GPU power forecasting, cooling-plant surprises, QuettaSim homogeneity wall
+- 2026-12-14: robot predictive interoception, on-robot detection gate, duration-dependent data-centre flexibility, inertia-dependent cooling failures, predictive BESS cooling
 
 Live posts: https://lizhouyu.github.io/technical_posts/
