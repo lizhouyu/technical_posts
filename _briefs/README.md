@@ -14,5 +14,8 @@ Archive of weekday research digests. One markdown file per brief, named `YYYY-MM
 - 2026-12-10: async VLA execution joules, AMD APU VLA engine, training-job twin, board power budget, utility flexibility
 - 2026-12-11: VLA hardware-in-the-loop, energy-aware robot control, GPU power forecasting, cooling-plant surprises, QuettaSim homogeneity wall
 - 2026-12-14: robot predictive interoception, on-robot detection gate, duration-dependent data-centre flexibility, inertia-dependent cooling failures, predictive BESS cooling
+- 2026-12-15: [asynchronous robot inference, GPU power models, and ramp smoothing](2026-12-15-async-vla-energy-gpu-power-twins-hess-ramps.md)
+- 2026-12-16: [ternary robot models, server power prediction, and grid oscillations](2026-12-16-ternary-vla-fpga-pinbeat-power-planner-grid-oscillations.md)
+- 2026-12-18: [cooling-loop cleanliness, fanless inference, and grid-to-job dispatch](2026-12-18-clean-cooling-loops-fanless-inference-grid-signals.md)
 
 Live posts: https://lizhouyu.github.io/technical_posts/
